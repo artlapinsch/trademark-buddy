@@ -30,6 +30,8 @@ The skill was built from a real session in which its author filed an EU trademar
 
 The blog post that accompanies this skill walks through the full story, including the surprises (an unexpected grant program, a pushback on class selection, a cosmetic HTTP 405 error during payment confirmation). Read it if you want a concrete sense of what the skill produces end-to-end.
 
+https://www.artlapinsch.com/trademark/
+
 ## Installation
 
 ### Option A: clone into a Claude project
